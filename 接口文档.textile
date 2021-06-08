@@ -1,5 +1,11 @@
-# 用户相关
+#登录即可偶
 GET /user/login
 
 上行
-user_name
+user_name   string     
+phone       int
+
+下行
+code    int    //1006 成功  其他均为失败
+msg     string
+result  object
